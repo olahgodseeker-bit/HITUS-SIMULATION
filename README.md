@@ -14,7 +14,7 @@ Softmax likelihood fit of a hierarchical learning model (first-order learning ra
 
 ## Figures
 
-![H Recovery](h-recovery.png)
+![H Recovery](H-recovery.png)
 ![Beta Recovery](beta-recovery.png)
 ![Tau Recovery](tau-recovery.png)
 
